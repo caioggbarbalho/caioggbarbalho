@@ -1,48 +1,42 @@
-
-<h1 align="left">Hello there, <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px">I'm Caio Barbalho</h1>
-<br>
-
-- 👋 I'm a 25yo brazilian developer going through my second college degree
-  - Currently in my second semester of System Analysis and Development
-    
-  - Also a B.A in Cinema (or Film, but Cinema sounds cooler 😎)
-    - Can we all just agree that translating degrees and such is kinda wack? 
+<h1 align="left">Hey there, I'm Caio Barbalho</h1>
 
 <br>
 
-- 🔭 I’m currently studying **Node.js**
-  
-- 👨‍💻 Knowledgeable about **HTML, CSS and JavaScript**
+- 👋 Brazilian **Salesforce Developer**, working with **Apex, LWC, SOQL and Flows**
+  - Sales Cloud, Service Cloud, Experience Cloud and Health Cloud projects for pharma and legal clients
+  - Graduated in Systems Analysis and Development, and also hold a B.A. in Film
 
 <br>
 
-- 💬 I'm preeeetty good at this english thingy (EF Level 16 ­ Upper Advanced ­ CEFR Level C2)
-    - I speak spanish (B2) as well and my native language is portuguese
- 
-- 🗣️ My years in Film made me a conflict-resolving, peacekeeping, ✨ *master communicator* ✨ 
-  - I mean, just saying, I'm a good team player 👍
+## 🛠️ What I work with
 
- <br>
- 
-- 🔥 Hot Take: LOST is the best goddamn series in this whole world and I'll fight you about it
-
-- 🎲 Fun fact: I'm a diehard TTRPG fan, watched all of Critical Role and DM for about 7 years now
-   
+- 💻 **Development:** Apex (Batch, Schedulable, test classes), LWC, SOQL, Flows, Custom Metadata
+- 🔌 **Integrations:** REST and MuleSoft between Salesforce orgs
+- 🔐 **Platform:** Profiles, Permission Sets, Sharing, Case Management
+- 🚀 **DevOps:** Git, SFDX, Jenkins, Change Sets and plenty of Pull Request reviews
 <br>
 
-- 📫 You can reach me at caiobarbalho@outlook.com
-- I'll try and update this once in a while, so if my over the top attempt to be funny worked send me a message =)
+## 🏅 Certifications
 
+- Salesforce Platform App Builder
+- Salesforce Platform Administrator
+- Salesforce Agentforce Specialist
+- Salesforce AI Associate
+- Salesforce Platform Foundations
+- Trailhead Ranger
 
+<br>
 
-<!---
-caioggbarbalho/caioggbarbalho is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-🔥
-- 👋 Hi, I’m @caioggbarbalho
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+## 💬 Beyond the code
 
---->
+- 🗣️ I speak english, spanish and my native language is portuguese
+- 🎬 My years in Film made me a good team player 👍
+- 🔥 Hot take: LOST is the best goddamn series in this whole world and I'll fight you about it
+- 🎲 Fun fact: diehard TTRPG fan, watched all of Critical Role, DMed for years, and I tinker with mods and homebrew for Pathfinder
+
+<br>
+
+## 📫 Get in touch
+
+- Email: caiobarbalho@outlook.com
+- LinkedIn: [linkedin.com/in/caio-barbalho](https://www.linkedin.com/in/caio-barbalho)
